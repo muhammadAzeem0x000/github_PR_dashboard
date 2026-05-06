@@ -27,11 +27,12 @@ export default function Header() {
         style={{
           maxWidth: "1400px",
           margin: "0 auto",
-          padding: "0 24px",
-          height: "64px",
+          padding: "12px 24px",
+          minHeight: "64px",
           display: "flex",
           alignItems: "center",
           justifyContent: "space-between",
+          flexWrap: "wrap",
           gap: "16px",
         }}
       >
@@ -78,7 +79,7 @@ export default function Header() {
         </div>
 
         {/* Right — Live indicator + timestamp */}
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
           <div
             style={{
               display: "flex",
